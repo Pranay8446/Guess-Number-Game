@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+    <main class="flex flex-col items-center justify-center min-h-screen gap-4 bg-gray-200">
+        <h1>Thik a number between 1 to 10</h1>
+
+        <span id="guess">Guess</span>
+
+        <div class="flex justify-center gap-3">
+            <button id="start" class="block" onclick="guessNumber()">Start</button>
+            <button id="less" class="block" onclick="less()">Less</button>
+            <button id="greater" class="block" onclick="greater()">Greater</button>
+            <button id="correct" class="hidden" onclick="correctGuess()">Correct</button>
+        </div>
+
+    </main>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
